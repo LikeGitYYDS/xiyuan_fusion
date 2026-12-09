@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "schemaVersion": 1,
+  "dataVersion": "source-only",
+  "crs": "WGS84",
+  "features": [],
+  "note": "公开源码未附校方校园路网。"
+}

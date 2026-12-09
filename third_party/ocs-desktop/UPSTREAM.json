@@ -1,0 +1,13 @@
+{
+  "component": "OCS Desktop",
+  "repository": "https://github.com/ocsjs/ocs-desktop",
+  "tag": "v3.9.1",
+  "commit": "2e7cc244fe56b002f2c1ff89951ab3c18ee7cbc7",
+  "releaseDate": "2026-11-03",
+  "license": "MIT",
+  "asset": "ocs-3.9.1-setup-win-x64.exe",
+  "assetSize": 111509660,
+  "assetSha256": "28e1af3647f049a04f01484e7608c6ef203f13bd3f118c05c0c2d5d3788d23c2",
+  "vendorScript": "scripts/vendor_ocs_desktop.py",
+  "runtimeDirectory": "components/ocs-desktop"
+}

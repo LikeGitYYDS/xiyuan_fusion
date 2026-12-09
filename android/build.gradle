@@ -1,0 +1,38 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+// Flutter 3.24 只把 `flutter` 扩展建在 `:app` 上，而 geolocator_android 4.6.2
+// 的 android/build.gradle 写的是 `compileSdk flutter.compileSdkVersion`，
+// 插件工程里拿不到该扩展，构建会在 `:geolocator_android` 报
+// "Could not get unknown property 'flutter' for extension 'android'"。
+// 这里在每个插件工程评估前，把 :app 上已有的 flutter 扩展挂过去。
+// 升级到 Flutter 3.27+ 或换掉 geolocator 后可删除本段。
+subprojects { p ->
+    if (p.name != 'app') {
+        p.beforeEvaluate {
+            if (p.extensions.findByName('flutter') == null) {
+                def appFlutter = p.rootProject
+                        .findProject(':app')?.extensions?.findByName('flutter')
+                if (appFlutter != null) {
+                    p.extensions.add('flutter', appFlutter)
+                }
+            }
+        }
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

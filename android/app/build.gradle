@@ -1,0 +1,101 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+// v2.2.13：release 正式签名（正式 keystore，取代 debug 签名）
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("key.properties")
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+def splitPerAbi = project.findProperty("split-per-abi")?.toBoolean() ?: false
+
+def abiByPlatform = ["android-arm": "armeabi-v7a", "android-arm64": "arm64-v8a", "android-x64": "x86_64"]
+def debugAbis = project.findProperty("target-platform")?.tokenize(",")
+        ?.collect { abiByPlatform[it] }?.findAll { it != null }
+
+android {
+    namespace = "icu.wxxydouge.wxxy_pocket"
+    compileSdk = 35
+    ndkVersion = "28.2.13676358"
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+        coreLibraryDesugaringEnabled = true
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_17
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                keyAlias = keystoreProperties.getProperty("keyAlias", System.getenv("ANDROID_KEY_ALIAS"))
+                keyPassword = keystoreProperties.getProperty("keyPassword", System.getenv("ANDROID_KEY_PASSWORD"))
+                storeFile = file(keystoreProperties["storeFile"])
+                storePassword = keystoreProperties.getProperty("storePassword", System.getenv("ANDROID_STORE_PASSWORD"))
+            }
+        }
+    }
+
+    defaultConfig {
+        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+        applicationId = "icu.wxxydouge.wxxy_pocket"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        minSdk = 21
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+        debug {
+            if (!splitPerAbi && debugAbis) {
+                ndk { abiFilters.addAll(debugAbis) }
+            }
+        }
+        release {
+            if (!splitPerAbi) {
+                ndk { abiFilters "arm64-v8a" }
+            }
+            // 开源版（2026-09-22）：有正式签名就用正式签名。
+            //
+            // ⚠️ 仓库不含 keystore（android/key.properties 与 *.jks 均被 .gitignore
+            // 排除）。贡献者 clone 后没有这两个文件 → 自动回退 **debug 签名**，
+            // 保证 `flutter build apk --release` 任何人都能直接构建成功；
+            // 维护者本地有 key.properties → 自动用正式签名发布。
+            signingConfig = keystorePropertiesFile.exists()
+                    ? signingConfigs.release
+                    : signingConfigs.debug
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+
+    // 方案B：恢复 .so 以 DEFLATE 压缩进 APK，显著减小安装包体积
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20240303")
+    implementation("androidx.work:work-runtime-ktx:2.7.1")
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
+    // 敏感操作验证：BiometricPrompt（指纹 / 人脸 / 设备凭据）
+    implementation("androidx.biometric:biometric:1.1.0")
+}

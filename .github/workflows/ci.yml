@@ -1,0 +1,34 @@
+name: CI
+
+# 每次 push / PR 自动做两件事：
+#   ① flutter analyze  —— 静态检查（warning 会让 CI 变红，info 不会）
+#   ② flutter test     —— 单元测试
+# 目的：任何贡献者的改动都在干净的机器上先体检一遍，不依赖维护者本地环境。
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch: # 也可在 Actions 页面手动触发
+
+jobs:
+  analyze-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Flutter（与项目锁定版本一致）
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.24.3
+          channel: stable
+          cache: true
+
+      - name: 拉取依赖
+        run: flutter pub get
+
+      - name: 静态检查
+        run: flutter analyze lib
+
+      - name: 单元测试
+        run: flutter test

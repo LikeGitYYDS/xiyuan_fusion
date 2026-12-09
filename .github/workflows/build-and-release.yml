@@ -1,0 +1,104 @@
+name: build-and-release
+
+on:
+  push:
+    tags: ['v*', '!v*-android-baseline']
+  workflow_dispatch:
+
+concurrency:
+  group: build-and-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.24.3
+          channel: stable
+      - uses: dtolnay/rust-toolchain@stable
+      - run: flutter pub get
+      - run: flutter analyze --no-pub lib
+      - run: flutter test --no-pub
+      - run: cargo test --locked --workspace --manifest-path rust/Cargo.toml
+      - name: Build Windows release + installer
+        run: |
+          choco install nsis -y --no-progress
+          ./scripts/build_release_windows.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer
+          path: dist/*_setup.exe
+          if-no-files-found: error
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.24.3
+          channel: stable
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+      - uses: android-actions/setup-android@v3
+      - name: Install NDK
+        run: echo "y" | sdkmanager --install "ndk;28.2.13676358" > /dev/null
+      - name: Configure signing (optional)
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [[ -n "$KEYSTORE_BASE64" ]]; then
+            printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/android-release.jks"
+            printf 'storeFile=%s/android-release.jks\n' "$RUNNER_TEMP" > android/key.properties
+          fi
+      - name: Build Android release APK
+        env:
+          ANDROID_STORE_PASSWORD: ${{ secrets.ANDROID_STORE_PASSWORD }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          sed -i 's#mirrors\.cloud\.tencent\.com/gradle#services.gradle.org/distributions#' android/gradle/wrapper/gradle-wrapper.properties
+          NDK_BIN="$ANDROID_HOME/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$NDK_BIN/aarch64-linux-android21-clang"
+          export CC_aarch64_linux_android="$CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER"
+          export AR_aarch64_linux_android="$NDK_BIN/llvm-ar"
+          (cd rust && cargo build --release --target aarch64-linux-android -p campus_network_ffi)
+          mkdir -p android/app/src/main/jniLibs/arm64-v8a
+          cp rust/target/aarch64-linux-android/release/libcampus_network_ffi.so android/app/src/main/jniLibs/arm64-v8a/
+          flutter pub get
+          flutter build apk --release --target-platform android-arm64 --dart-define="XIYUAN_RELEASE_REPOSITORY=$GITHUB_REPOSITORY"
+          AAPT=$(find "$ANDROID_HOME/build-tools" -name aapt -type f | sort -V | tail -n 1)
+          python3 scripts/android_release_metadata.py build/app/outputs/flutter-apk/app-release.apk "$AAPT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-apk
+          path: |
+            build/app/outputs/flutter-apk/app-release.apk
+            build/app/outputs/flutter-apk/android-arm64.json
+          if-no-files-found: error
+
+  release:
+    needs: [windows, android]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - uses: softprops/action-gh-release@v2
+        with:
+          fail_on_unmatched_files: true
+          files: |
+            artifacts/windows-installer/*_setup.exe
+            artifacts/android-apk/app-release.apk
+            artifacts/android-apk/android-arm64.json

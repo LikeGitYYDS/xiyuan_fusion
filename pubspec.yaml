@@ -1,0 +1,101 @@
+name: xiyuan_pocket
+description: "掌上锡院 —— 无锡学院校园生活助手"
+publish_to: 'none'
+version: 1.1.0+15
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  http: ^1.2.2
+  crypto: ^3.0.8
+  pointycastle: ^3.9.1
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.0.0
+  flutter_local_notifications:
+    path: third_party/flutter_local_notifications
+  timezone: ^0.10.0
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.0
+  share_plus: ^10.0.0
+  webview_flutter: 4.4.2
+  dio: ^5.4.0
+  # 原生 FFI 绑定（阶段 2：Dart ↔ Rust 校园网核心 campus_network_ffi）
+  ffi: ^2.1.3
+  # 运行时读取真实版本号（值来自下面 flutter 段的 version，编译进 APK）——
+  # 标准做法，避免"手写副本与 pubspec 不一致"（原 lib/version.dart 已删）。
+  #
+  # ⚠️ 必须锁 8.x，别升 9.x（CI 实测踩到）：
+  #   package_info_plus 9.x 的 android/build.gradle 改用新式插件模板
+  #   （`compileSdk = flutter.compileSdkVersion`），该属性要 Flutter 3.29+；
+  #   本项目 Flutter 3.24.3 会直接报
+  #   "Could not get unknown property 'flutter' for extension 'android'"。
+  #   8.3.1 用的是硬编码 `compileSdk 34`，可正常构建。
+  #   注：光看 Min Dart SDK（9.x 标 3.3）看不出这个问题，得看 Android 模板。
+  package_info_plus: ^8.0.0
+  # 验证码识别（本地 CAS 登录需要）：解码图片后做模板匹配。
+  image: ^4.5.0
+  # 课表背景图（v1.1.0，与在线版对齐）：选图 + 拷贝到文档目录持久化
+  # （image_picker 返回的是临时路径，直接存会「过几天就丢」）
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+  # 桌面小组件数据桥（v1.0.0 铺垫）：Dart ↔ 原生共享存储 + 跨平台刷新入口。
+  # 锁 0.7.0，原因（实测，勿随意改版本）：
+  #  - 0.4.1 的 Dart 代码用老 API `ViewConfiguration(size:)`，Flutter 3.24.3
+  #    已改为 logicalConstraints，AOT 编译直接失败（构建验证已踩到）。
+  #  - 0.9.3+ 要求 Dart >=3.10 / Flutter >=3.38，本项目为 3.5.3 / 3.24.3。
+  #  - 0.9.2+1 会把 androidx.work + coroutines 一并拖进来；0.7.0 原生侧只多
+  #    一个 androidx.glance:glance-appwidget:1.0.0，是兼容版本里最轻的。
+  # 存储契约：SharedPreferences("HomeWidgetPreferences")，key 原样使用。
+  home_widget: 0.7.0
+  file_picker: ^8.3.7
+  # ── 校园步行导航（docs/ANDROID_CAMPUS_NAVIGATION.md）─────────────────────
+  # 离线矢量底图 + 绘制图层。7.0.2 是能在 Flutter 3.24.3 / Dart 3.5.3 上
+  # 解析的最高兼容线；8.x 要求 Dart >=3.6，本项目升不上去（同 package_info_plus
+  # 那条注释的原因）。不接在线瓦片，只用 TileLayer 之外的几何图层。
+  flutter_map: 7.0.2
+  # 经纬度载体（flutter_map 自身也依赖它，显式声明避免版本漂移）
+  latlong2: ^0.9.1
+  # 图算法：Dijkstra 的 shortestPath。够用且纯 Dart，不引图数据库。
+  more: 4.4.0
+  # 定位（阶段 C 前台导航）。**只依赖 geolocator_android**，不引 geolocator
+  # 门面包：门包会把 apple/web/windows 实现一并注册进来，而本项目的定位
+  # 只用于前台 Android 手机（Windows 端不做定位，见 adapter 里的平台判断）。
+  # geolocator_android 4.6.2 自带 dartPluginClass 注册，直接用它的
+  # GeolocatorAndroid 实例即可，类型（Position/LocationPermission）由它再导出。
+  geolocator_android: 4.6.2
+  # ── OCS 网课工作台（docs/WINDOWS_OCS_INTEGRATION.md）─────────────────────
+  # 本地题库走 SQLite，Dart 直连 FFI。**锁 2.9.4**：
+  #  - 2.9.4 的 environment 是 `>=3.5.0 <4.0.0`，正好覆盖本项目 Dart 3.5.3；
+  #  - 3.x 线往上抬了 SDK 下限，Flutter 3.24.3 解析不了。
+  # 运行时用系统 `winsqlite3.dll`（见 services/ocs/ocs_database.dart 的
+  # open.overrideFor），不额外随包带 DLL。
+  sqlite3: 2.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 内置内容快照（首次启动写入本地缓存，消息页秒出内容；
+  # 数据来自服务器此前爬好的教务处公告 + 校园资讯，见 services/seed_data.dart）
+  assets:
+    - assets/data/lab_rooms.json
+    - assets/seed/handbook_2026.json
+    - assets/legal/privacy_policy.md
+    - assets/legal/user_agreement.md
+    - assets/seed/app_seed.json
+    # 步行路网（版本化 GeoJSON）。文件物理位置在 android/app/src/main/assets/
+    # 下，这样 Kotlin 侧 AssetManager 和 Flutter 侧 rootBundle 读的是同一份，
+    # 不会出现「原生读旧、Dart 读新」的版本漂移。见 services/campus_navigation/。
+    - android/app/src/main/assets/campus_nav/campus_graph.geojson

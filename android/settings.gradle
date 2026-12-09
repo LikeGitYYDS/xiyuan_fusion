@@ -1,0 +1,55 @@
+pluginManagement {
+    def flutterSdkPath = {
+        def properties = new Properties()
+        file("local.properties").withInputStream { properties.load(it) }
+        def flutterSdkPath = properties.getProperty("flutter.sdk")
+        assert flutterSdkPath != null, "flutter.sdk not set in local.properties"
+        return flutterSdkPath
+    }()
+
+    includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
+
+    repositories {
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/central' }
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id "dev.flutter.flutter-plugin-loader" version "1.0.0"
+    id "com.android.application" version "8.7.0" apply false
+    id "org.jetbrains.kotlin.android" version "1.8.22" apply false
+}
+
+include ":app"
+
+gradle.beforeProject { app ->
+    def buildsRelease = gradle.startParameter.taskNames.any {
+        def task = it.tokenize(":").last()
+        task.endsWith("Release") || task in ["assemble", "bundle", "build"]
+    }
+    if (app.path != ":app" || !buildsRelease) return
+
+    def arm64 = "android-arm64"
+    def requested = app.findProperty("target-platform")?.tokenize(",")
+    if (requested && !requested.contains(arm64)) {
+        throw new GradleException("Android release supports arm64-v8a. Use --target-platform android-arm64.")
+    }
+    // Flutter reads this property while applying its Gradle plugin.
+    app.ext.set("target-platform", arm64)
+}
+
+dependencyResolutionManagement {
+    repositories {
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/central' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        google()
+        mavenCentral()
+    }
+}

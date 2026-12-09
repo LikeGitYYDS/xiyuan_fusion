@@ -1,0 +1,16 @@
+[package]
+name = "campus_network_ffi"
+version = "0.1.0"
+edition = "2021"
+description = "campus_network 的 C ABI 动态库（cdylib）"
+
+[lib]
+name = "campus_network_ffi"
+crate-type = ["cdylib"]
+
+[dependencies]
+campus_network = { path = "../campus_network" }
+serde_json = "1"
+
+[build-dependencies]
+cc = "1"

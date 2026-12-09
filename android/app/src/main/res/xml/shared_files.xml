@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="arm64_updates" path="arm64_updates/" />
+    <cache-path name="cloud_scans" path="cloud_scans/" />
+    <files-path name="resource_downloads" path="../app_flutter/resource_center/downloads/" />
+</paths>

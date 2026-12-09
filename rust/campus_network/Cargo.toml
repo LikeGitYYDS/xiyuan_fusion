@@ -1,0 +1,42 @@
+[package]
+name = "campus_network"
+version = "0.1.0"
+edition = "2021"
+description = "校园网 Dr.COM Portal 核心（纯 Rust，跨平台）"
+
+[lib]
+name = "campus_network"
+path = "src/lib.rs"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "http2", "rustls-tls", "charset", "cookies", "multipart"] }
+tokio = { version = "1", features = ["rt-multi-thread", "time", "net", "macros", "io-util"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+arc-swap = "1"
+dashmap = "6"
+lazy_static = "1.5"
+url = "2"
+regex = "1"
+chrono = "0.4"
+urlencoding = "2"
+parking_lot = "0.12"
+encoding_rs = "0.8"
+thiserror = "2"
+base64 = "0.22"
+# 自助服务系统登录密码提交格式 = 标准小写 MD5 hex（crate 名 md5，包名 md-5）
+md-5 = "0.10"
+# WebVPN（深澜 Srun）协议核心：AES-128-CFB128 包装、RSA(CAS token)、大数
+# （版本与只读源 Wxxy-CampusLogin/tauri-app/src-tauri/Cargo.toml 保持一致）
+aes = "0.8"
+cfb-mode = "0.8"
+hex = "0.4"
+num-bigint-dig = "0.8"
+num-traits = "0.2"
+# CAS kaptcha 自动解题需要解码 PNG 验证码（与源工程同版本/同 feature）
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+libc = "0.2"
+getrandom = "0.2"
+httparse = "1"

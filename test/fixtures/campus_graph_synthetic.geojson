@@ -1,0 +1,9285 @@
+{
+  "type": "FeatureCollection",
+  "name": "campus_walk_graph",
+  "schemaVersion": 1,
+  "dataVersion": "2026.11-campus.2",
+  "surveyedOn": "2026-11-22",
+  "crs": "WGS84",
+  "defaultStartNodeId": "e_lib",
+  "note": "全校示意路网：楼名与相对方位取自随包鸟瞰图，尺寸、道路、入口均为示意，未经现场核实。",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "area",
+        "areaId": "a_lake",
+        "kind": "water",
+        "name": "锡院湖"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4637475,
+              31.5929644
+            ],
+            [
+              120.4637223,
+              31.5930844
+            ],
+            [
+              120.4636483,
+              31.5931983
+            ],
+            [
+              120.4635289,
+              31.5933005
+            ],
+            [
+              120.4633703,
+              31.5933858
+            ],
+            [
+              120.4631803,
+              31.59345
+            ],
+            [
+              120.4629685,
+              31.5934899
+            ],
+            [
+              120.4627456,
+              31.5935034
+            ],
+            [
+              120.4625227,
+              31.5934899
+            ],
+            [
+              120.4623109,
+              31.59345
+            ],
+            [
+              120.462121,
+              31.5933858
+            ],
+            [
+              120.4619623,
+              31.5933005
+            ],
+            [
+              120.461843,
+              31.5931983
+            ],
+            [
+              120.4617689,
+              31.5930844
+            ],
+            [
+              120.4617438,
+              31.5929644
+            ],
+            [
+              120.4617689,
+              31.5928445
+            ],
+            [
+              120.461843,
+              31.5927306
+            ],
+            [
+              120.4619623,
+              31.5926284
+            ],
+            [
+              120.462121,
+              31.592543
+            ],
+            [
+              120.4623109,
+              31.5924788
+            ],
+            [
+              120.4625227,
+              31.592439
+            ],
+            [
+              120.4627456,
+              31.5924254
+            ],
+            [
+              120.4629685,
+              31.592439
+            ],
+            [
+              120.4631803,
+              31.5924788
+            ],
+            [
+              120.4633703,
+              31.592543
+            ],
+            [
+              120.4635289,
+              31.5926284
+            ],
+            [
+              120.4636483,
+              31.5927306
+            ],
+            [
+              120.4637223,
+              31.5928445
+            ],
+            [
+              120.4637475,
+              31.5929644
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "area",
+        "areaId": "a_track",
+        "kind": "sports",
+        "name": "田径场"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4669639,
+              31.5951204
+            ],
+            [
+              120.4685458,
+              31.5951204
+            ],
+            [
+              120.4685458,
+              31.5957492
+            ],
+            [
+              120.4669639,
+              31.5957492
+            ],
+            [
+              120.4669639,
+              31.5951204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "area",
+        "areaId": "a_basketball",
+        "kind": "sports",
+        "name": "篮球场"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4590546,
+              31.5938178
+            ],
+            [
+              120.4611637,
+              31.5938178
+            ],
+            [
+              120.4611637,
+              31.594267
+            ],
+            [
+              120.4590546,
+              31.594267
+            ],
+            [
+              120.4590546,
+              31.5938178
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "area",
+        "areaId": "a_lawn_lake",
+        "kind": "green",
+        "name": "湖畔草坪"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.461691,
+              31.5938627
+            ],
+            [
+              120.4636947,
+              31.5938627
+            ],
+            [
+              120.4636947,
+              31.5948958
+            ],
+            [
+              120.461691,
+              31.5948958
+            ],
+            [
+              120.461691,
+              31.5938627
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "area",
+        "areaId": "a_lawn_south",
+        "kind": "green",
+        "name": "南门草坪"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4643275,
+              31.5922458
+            ],
+            [
+              120.4660148,
+              31.5922458
+            ],
+            [
+              120.4660148,
+              31.5926949
+            ],
+            [
+              120.4643275,
+              31.5926949
+            ],
+            [
+              120.4643275,
+              31.5922458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "gym",
+        "name": "体育馆",
+        "aliases": [
+          "风雨操场"
+        ],
+        "category": "sports",
+        "region": "sports",
+        "height": 26,
+        "entranceIds": [
+          "e_gym"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4595819,
+              31.5952102
+            ],
+            [
+              120.4610583,
+              31.5952102
+            ],
+            [
+              120.4610583,
+              31.5957492
+            ],
+            [
+              120.4595819,
+              31.5957492
+            ],
+            [
+              120.4595819,
+              31.5952102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "stadium",
+        "name": "主体育场",
+        "aliases": [
+          "操场",
+          "田径场"
+        ],
+        "category": "sports",
+        "region": "sports",
+        "height": 8,
+        "entranceIds": [
+          "e_stadium"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.461691,
+              31.5950755
+            ],
+            [
+              120.4636947,
+              31.5950755
+            ],
+            [
+              120.4636947,
+              31.5957492
+            ],
+            [
+              120.461691,
+              31.5957492
+            ],
+            [
+              120.461691,
+              31.5950755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "canteen_m",
+        "name": "梅园餐厅",
+        "aliases": [
+          "梅园食堂",
+          "北食堂"
+        ],
+        "category": "dining",
+        "region": "living",
+        "height": 12,
+        "entranceIds": [
+          "e_canteen_m"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4643275,
+              31.5952102
+            ],
+            [
+              120.4652766,
+              31.5952102
+            ],
+            [
+              120.4652766,
+              31.5955695
+            ],
+            [
+              120.4643275,
+              31.5955695
+            ],
+            [
+              120.4643275,
+              31.5952102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "shangxian",
+        "name": "尚贤楼",
+        "aliases": [
+          "尚贤"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 22,
+        "entranceIds": [
+          "e_shangxian"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.464222,
+              31.5945365
+            ],
+            [
+              120.4650657,
+              31.5945365
+            ],
+            [
+              120.4650657,
+              31.5948958
+            ],
+            [
+              120.464222,
+              31.5948958
+            ],
+            [
+              120.464222,
+              31.5945365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "shangshan",
+        "name": "尚善楼",
+        "aliases": [
+          "尚善"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 22,
+        "entranceIds": [
+          "e_shangshan",
+          "e_shangshan_n"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4653821,
+              31.5945365
+            ],
+            [
+              120.4662257,
+              31.5945365
+            ],
+            [
+              120.4662257,
+              31.5948958
+            ],
+            [
+              120.4653821,
+              31.5948958
+            ],
+            [
+              120.4653821,
+              31.5945365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "shangzhen",
+        "name": "尚真楼",
+        "aliases": [
+          "尚真"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 22,
+        "entranceIds": [
+          "e_shangzhen"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.466753,
+              31.5945365
+            ],
+            [
+              120.4675967,
+              31.5945365
+            ],
+            [
+              120.4675967,
+              31.5948958
+            ],
+            [
+              120.466753,
+              31.5948958
+            ],
+            [
+              120.466753,
+              31.5945365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "shangmei",
+        "name": "尚美楼",
+        "aliases": [
+          "尚美"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 22,
+        "entranceIds": [
+          "e_shangmei"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4678076,
+              31.5945365
+            ],
+            [
+              120.4686513,
+              31.5945365
+            ],
+            [
+              120.4686513,
+              31.5948958
+            ],
+            [
+              120.4678076,
+              31.5948958
+            ],
+            [
+              120.4678076,
+              31.5945365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "siqi",
+        "name": "思齐楼",
+        "aliases": [
+          "思齐"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 20,
+        "entranceIds": [
+          "e_siqi"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.464222,
+              31.5938627
+            ],
+            [
+              120.4650657,
+              31.5938627
+            ],
+            [
+              120.4650657,
+              31.5942221
+            ],
+            [
+              120.464222,
+              31.5942221
+            ],
+            [
+              120.464222,
+              31.5938627
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "siquan",
+        "name": "思泉楼",
+        "aliases": [
+          "思泉"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 20,
+        "entranceIds": [
+          "e_siquan"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4653821,
+              31.5938627
+            ],
+            [
+              120.4662257,
+              31.5938627
+            ],
+            [
+              120.4662257,
+              31.5942221
+            ],
+            [
+              120.4653821,
+              31.5942221
+            ],
+            [
+              120.4653821,
+              31.5938627
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "siyuan",
+        "name": "思源楼",
+        "aliases": [
+          "思源"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 20,
+        "entranceIds": [
+          "e_siyuan"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4668057,
+              31.5931441
+            ],
+            [
+              120.4676494,
+              31.5931441
+            ],
+            [
+              120.4676494,
+              31.5935034
+            ],
+            [
+              120.4668057,
+              31.5935034
+            ],
+            [
+              120.4668057,
+              31.5931441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "sixian",
+        "name": "思贤楼",
+        "aliases": [
+          "思贤"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 20,
+        "entranceIds": [
+          "e_sixian"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4678076,
+              31.5931441
+            ],
+            [
+              120.4686513,
+              31.5931441
+            ],
+            [
+              120.4686513,
+              31.5935034
+            ],
+            [
+              120.4678076,
+              31.5935034
+            ],
+            [
+              120.4678076,
+              31.5931441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "lib",
+        "name": "图书馆",
+        "aliases": [
+          "图书信息中心",
+          "图书馆东门"
+        ],
+        "category": "library",
+        "region": "teaching",
+        "height": 28,
+        "entranceIds": [
+          "e_lib",
+          "e_lib_s"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4621129,
+              31.5915271
+            ],
+            [
+              120.4633784,
+              31.5915271
+            ],
+            [
+              120.4633784,
+              31.5921559
+            ],
+            [
+              120.4621129,
+              31.5921559
+            ],
+            [
+              120.4621129,
+              31.5915271
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "auditorium",
+        "name": "滨江大礼堂",
+        "aliases": [
+          "大礼堂",
+          "报告厅"
+        ],
+        "category": "hall",
+        "region": "teaching",
+        "height": 20,
+        "entranceIds": [
+          "e_auditorium"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4655403,
+              31.5923536
+            ],
+            [
+              120.4663312,
+              31.5923536
+            ],
+            [
+              120.4663312,
+              31.5926949
+            ],
+            [
+              120.4655403,
+              31.5926949
+            ],
+            [
+              120.4655403,
+              31.5923536
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "activity",
+        "name": "学生活动中心",
+        "aliases": [
+          "活动中心",
+          "社团楼"
+        ],
+        "category": "service",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_activity"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4647493,
+              31.5928566
+            ],
+            [
+              120.4658039,
+              31.5928566
+            ],
+            [
+              120.4658039,
+              31.5935483
+            ],
+            [
+              120.4647493,
+              31.5935483
+            ],
+            [
+              120.4647493,
+              31.5928566
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "minxue",
+        "name": "敏学楼",
+        "aliases": [
+          "敏学",
+          "敏学楼A座"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 24,
+        "entranceIds": [
+          "e_minxue",
+          "e_minxue_n"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4592128,
+              31.5930543
+            ],
+            [
+              120.4603728,
+              31.5930543
+            ],
+            [
+              120.4603728,
+              31.5935932
+            ],
+            [
+              120.4592128,
+              31.5935932
+            ],
+            [
+              120.4592128,
+              31.5930543
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "duxue",
+        "name": "笃学楼",
+        "aliases": [
+          "笃学"
+        ],
+        "category": "teaching",
+        "region": "teaching",
+        "height": 20,
+        "entranceIds": [
+          "e_duxue"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4592655,
+              31.5923805
+            ],
+            [
+              120.4603201,
+              31.5923805
+            ],
+            [
+              120.4603201,
+              31.5928297
+            ],
+            [
+              120.4592655,
+              31.5928297
+            ],
+            [
+              120.4592655,
+              31.5923805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "research",
+        "name": "南京信息工程大学无锡研究院",
+        "aliases": [
+          "无锡研究院",
+          "研究院"
+        ],
+        "category": "research",
+        "region": "research",
+        "height": 30,
+        "entranceIds": [
+          "e_research"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4666476,
+              31.591617
+            ],
+            [
+              120.4683349,
+              31.591617
+            ],
+            [
+              120.4683349,
+              31.5921559
+            ],
+            [
+              120.4666476,
+              31.5921559
+            ],
+            [
+              120.4666476,
+              31.591617
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "iccenter",
+        "name": "集成电路工艺联合创新中心",
+        "aliases": [
+          "集成电路中心",
+          "创新中心"
+        ],
+        "category": "research",
+        "region": "research",
+        "height": 24,
+        "entranceIds": [
+          "e_iccenter"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.466753,
+              31.5924254
+            ],
+            [
+              120.4679131,
+              31.5924254
+            ],
+            [
+              120.4679131,
+              31.5928746
+            ],
+            [
+              120.466753,
+              31.5928746
+            ],
+            [
+              120.466753,
+              31.5924254
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "teacher",
+        "name": "教师公寓",
+        "aliases": [
+          "教工宿舍"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 34,
+        "entranceIds": [
+          "e_teacher"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4670694,
+              31.591078
+            ],
+            [
+              120.4677021,
+              31.591078
+            ],
+            [
+              120.4677021,
+              31.5914373
+            ],
+            [
+              120.4670694,
+              31.5914373
+            ],
+            [
+              120.4670694,
+              31.591078
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "police",
+        "name": "警务室",
+        "aliases": [
+          "保卫处"
+        ],
+        "category": "service",
+        "region": "service",
+        "height": 6,
+        "entranceIds": [
+          "e_police"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4629565,
+              31.5908983
+            ],
+            [
+              120.4634838,
+              31.5908983
+            ],
+            [
+              120.4634838,
+              31.5911678
+            ],
+            [
+              120.4629565,
+              31.5911678
+            ],
+            [
+              120.4629565,
+              31.5908983
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li1",
+        "name": "李园1号",
+        "aliases": [
+          "李园1"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li1"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4590546,
+              31.5920302
+            ],
+            [
+              120.459603,
+              31.5920302
+            ],
+            [
+              120.459603,
+              31.5921739
+            ],
+            [
+              120.4590546,
+              31.5921739
+            ],
+            [
+              120.4590546,
+              31.5920302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li2",
+        "name": "李园2号",
+        "aliases": [
+          "李园2"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li2"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4599404,
+              31.5920302
+            ],
+            [
+              120.4604888,
+              31.5920302
+            ],
+            [
+              120.4604888,
+              31.5921739
+            ],
+            [
+              120.4599404,
+              31.5921739
+            ],
+            [
+              120.4599404,
+              31.5920302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li3",
+        "name": "李园3号",
+        "aliases": [
+          "李园3"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li3"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4608263,
+              31.5920302
+            ],
+            [
+              120.4613747,
+              31.5920302
+            ],
+            [
+              120.4613747,
+              31.5921739
+            ],
+            [
+              120.4608263,
+              31.5921739
+            ],
+            [
+              120.4608263,
+              31.5920302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li4",
+        "name": "李园4号",
+        "aliases": [
+          "李园4"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li4"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4590546,
+              31.5917068
+            ],
+            [
+              120.459603,
+              31.5917068
+            ],
+            [
+              120.459603,
+              31.5918505
+            ],
+            [
+              120.4590546,
+              31.5918505
+            ],
+            [
+              120.4590546,
+              31.5917068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li5",
+        "name": "李园5号",
+        "aliases": [
+          "李园5"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li5"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4599404,
+              31.5917068
+            ],
+            [
+              120.4604888,
+              31.5917068
+            ],
+            [
+              120.4604888,
+              31.5918505
+            ],
+            [
+              120.4599404,
+              31.5918505
+            ],
+            [
+              120.4599404,
+              31.5917068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li6",
+        "name": "李园6号",
+        "aliases": [
+          "李园6"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li6"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4608263,
+              31.5917068
+            ],
+            [
+              120.4613747,
+              31.5917068
+            ],
+            [
+              120.4613747,
+              31.5918505
+            ],
+            [
+              120.4608263,
+              31.5918505
+            ],
+            [
+              120.4608263,
+              31.5917068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li7",
+        "name": "李园7号",
+        "aliases": [
+          "李园7"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li7"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4590546,
+              31.5913834
+            ],
+            [
+              120.459603,
+              31.5913834
+            ],
+            [
+              120.459603,
+              31.5915271
+            ],
+            [
+              120.4590546,
+              31.5915271
+            ],
+            [
+              120.4590546,
+              31.5913834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li8",
+        "name": "李园8号",
+        "aliases": [
+          "李园8"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li8"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4599404,
+              31.5913834
+            ],
+            [
+              120.4604888,
+              31.5913834
+            ],
+            [
+              120.4604888,
+              31.5915271
+            ],
+            [
+              120.4599404,
+              31.5915271
+            ],
+            [
+              120.4599404,
+              31.5913834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li9",
+        "name": "李园9号",
+        "aliases": [
+          "李园9"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li9"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4608263,
+              31.5913834
+            ],
+            [
+              120.4613747,
+              31.5913834
+            ],
+            [
+              120.4613747,
+              31.5915271
+            ],
+            [
+              120.4608263,
+              31.5915271
+            ],
+            [
+              120.4608263,
+              31.5913834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li10",
+        "name": "李园10号",
+        "aliases": [
+          "李园10"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li10"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4590546,
+              31.59106
+            ],
+            [
+              120.459603,
+              31.59106
+            ],
+            [
+              120.459603,
+              31.5912037
+            ],
+            [
+              120.4590546,
+              31.5912037
+            ],
+            [
+              120.4590546,
+              31.59106
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "li11",
+        "name": "李园11号",
+        "aliases": [
+          "李园11"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_li11"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4608263,
+              31.59106
+            ],
+            [
+              120.4613747,
+              31.59106
+            ],
+            [
+              120.4613747,
+              31.5912037
+            ],
+            [
+              120.4608263,
+              31.5912037
+            ],
+            [
+              120.4608263,
+              31.59106
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "tao1",
+        "name": "桃园1号",
+        "aliases": [
+          "桃园1"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_tao1"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4643275,
+              31.5917607
+            ],
+            [
+              120.464918,
+              31.5917607
+            ],
+            [
+              120.464918,
+              31.5919044
+            ],
+            [
+              120.4643275,
+              31.5919044
+            ],
+            [
+              120.4643275,
+              31.5917607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "tao2",
+        "name": "桃园2号",
+        "aliases": [
+          "桃园2"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_tao2"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4649813,
+              31.5917607
+            ],
+            [
+              120.4655719,
+              31.5917607
+            ],
+            [
+              120.4655719,
+              31.5919044
+            ],
+            [
+              120.4649813,
+              31.5919044
+            ],
+            [
+              120.4649813,
+              31.5917607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "tao3",
+        "name": "桃园3号",
+        "aliases": [
+          "桃园3"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_tao3"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4656352,
+              31.5917607
+            ],
+            [
+              120.4662257,
+              31.5917607
+            ],
+            [
+              120.4662257,
+              31.5919044
+            ],
+            [
+              120.4656352,
+              31.5919044
+            ],
+            [
+              120.4656352,
+              31.5917607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "tao4",
+        "name": "桃园4号",
+        "aliases": [
+          "桃园4"
+        ],
+        "category": "dorm",
+        "region": "living",
+        "height": 18,
+        "entranceIds": [
+          "e_tao4"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4649813,
+              31.5914373
+            ],
+            [
+              120.4655719,
+              31.5914373
+            ],
+            [
+              120.4655719,
+              31.591581
+            ],
+            [
+              120.4649813,
+              31.591581
+            ],
+            [
+              120.4649813,
+              31.5914373
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "gate_n",
+        "name": "北门",
+        "aliases": [],
+        "category": "gate",
+        "region": "gate",
+        "height": 8,
+        "entranceIds": [
+          "e_gate_n"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4638529,
+              31.5957672
+            ],
+            [
+              120.4639584,
+              31.5957672
+            ],
+            [
+              120.4639584,
+              31.5958211
+            ],
+            [
+              120.4638529,
+              31.5958211
+            ],
+            [
+              120.4638529,
+              31.5957672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "gate_s",
+        "name": "南门",
+        "aliases": [],
+        "category": "gate",
+        "region": "gate",
+        "height": 8,
+        "entranceIds": [
+          "e_gate_s"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4638529,
+              31.5903773
+            ],
+            [
+              120.4639584,
+              31.5903773
+            ],
+            [
+              120.4639584,
+              31.5904312
+            ],
+            [
+              120.4638529,
+              31.5904312
+            ],
+            [
+              120.4638529,
+              31.5903773
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "gate_e",
+        "name": "东门",
+        "aliases": [],
+        "category": "gate",
+        "region": "gate",
+        "height": 8,
+        "entranceIds": [
+          "e_gate_e"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4690415,
+              31.5928476
+            ],
+            [
+              120.4691469,
+              31.5928476
+            ],
+            [
+              120.4691469,
+              31.5929015
+            ],
+            [
+              120.4690415,
+              31.5929015
+            ],
+            [
+              120.4690415,
+              31.5928476
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "place",
+        "placeId": "gate_w",
+        "name": "西门",
+        "aliases": [],
+        "category": "gate",
+        "region": "gate",
+        "height": 8,
+        "entranceIds": [
+          "e_gate_w"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.4584535,
+              31.5928476
+            ],
+            [
+              120.4585589,
+              31.5928476
+            ],
+            [
+              120.4585589,
+              31.5929015
+            ],
+            [
+              120.4584535,
+              31.5929015
+            ],
+            [
+              120.4584535,
+              31.5928476
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_120",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.591078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_200",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5917966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_250",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_280",
+        "kind": "junction",
+        "name": "西门南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5925153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_360",
+        "kind": "junction",
+        "name": "西门北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5932339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_440",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5939526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_520",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5946712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_600",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.5953899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n40_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584218,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_120",
+        "kind": "junction",
+        "name": "李园11号东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.591078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_200",
+        "kind": "junction",
+        "name": "李园6号东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5917966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_250",
+        "kind": "junction",
+        "name": "李园3号东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_280",
+        "kind": "junction",
+        "name": "李园3号东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5925153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_360",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5932339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_440",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5939526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_520",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5946712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_600",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.5953899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n330_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4614801,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_40",
+        "kind": "junction",
+        "name": "南门东南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_120",
+        "kind": "junction",
+        "name": "警务室东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.591078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_200",
+        "kind": "junction",
+        "name": "桃园1号西侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5917966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_250",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_280",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5925153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_360",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5932339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_440",
+        "kind": "junction",
+        "name": "思齐楼西侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5939526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_520",
+        "kind": "junction",
+        "name": "尚贤楼西侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5946712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_600",
+        "kind": "junction",
+        "name": "北门南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.5953899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n570_650",
+        "kind": "junction",
+        "name": "北门东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4640111,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_120",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.591078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_200",
+        "kind": "junction",
+        "name": "桃园3号东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5917966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_250",
+        "kind": "junction",
+        "name": "滨江大礼堂东南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_280",
+        "kind": "junction",
+        "name": "滨江大礼堂东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5925153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_360",
+        "kind": "junction",
+        "name": "思源楼西侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5932339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_440",
+        "kind": "junction",
+        "name": "思泉楼东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5939526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_520",
+        "kind": "junction",
+        "name": "尚真楼西侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5946712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_600",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.5953899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n810_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4665421,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_120",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.591078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_200",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5917966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_250",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_280",
+        "kind": "junction",
+        "name": "东门南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5925153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_360",
+        "kind": "junction",
+        "name": "东门北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5932339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_440",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5939526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_520",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5946712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_600",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.5953899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1060_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4691786,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n120_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4592655,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n200_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4601092,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n280_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4609528,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n360_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4617965,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n440_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4626402,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n520_40",
+        "kind": "junction",
+        "name": "南门西侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4634838,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n600_40",
+        "kind": "junction",
+        "name": "南门东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4643275,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n680_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4651711,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n760_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4660148,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n840_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4668585,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n920_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4677021,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1000_40",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4685458,
+          31.5903593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n120_250",
+        "kind": "junction",
+        "name": "李园1号北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4592655,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n200_250",
+        "kind": "junction",
+        "name": "李园2号西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4601092,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n280_250",
+        "kind": "junction",
+        "name": "李园3号西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4609528,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n360_250",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4617965,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n440_250",
+        "kind": "junction",
+        "name": "图书馆北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4626402,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n520_250",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4634838,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n600_250",
+        "kind": "junction",
+        "name": "桃园1号西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4643275,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n680_250",
+        "kind": "junction",
+        "name": "桃园2号北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4651711,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n760_250",
+        "kind": "junction",
+        "name": "滨江大礼堂南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4660148,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n840_250",
+        "kind": "junction",
+        "name": "集成电路工艺联合创新中心西南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4668585,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n920_250",
+        "kind": "junction",
+        "name": "南京信息工程大学无锡研究院东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4677021,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1000_250",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4685458,
+          31.5922458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n120_410",
+        "kind": "junction",
+        "name": "敏学楼西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4592655,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n200_410",
+        "kind": "junction",
+        "name": "敏学楼东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4601092,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n280_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4609528,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n360_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4617965,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n440_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4626402,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n520_410",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4634838,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n600_410",
+        "kind": "junction",
+        "name": "思齐楼西南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4643275,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n680_410",
+        "kind": "junction",
+        "name": "学生活动中心北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4651711,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n760_410",
+        "kind": "junction",
+        "name": "思泉楼东南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4660148,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n840_410",
+        "kind": "junction",
+        "name": "思源楼西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4668585,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n920_410",
+        "kind": "junction",
+        "name": "思源楼东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4677021,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1000_410",
+        "kind": "junction",
+        "name": "思贤楼东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4685458,
+          31.5936831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n120_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4592655,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n200_560",
+        "kind": "junction",
+        "name": "体育馆南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4601092,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n280_560",
+        "kind": "junction",
+        "name": "体育馆东南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4609528,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n360_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4617965,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n440_560",
+        "kind": "junction",
+        "name": "主体育场南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4626402,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n520_560",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4634838,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n600_560",
+        "kind": "junction",
+        "name": "尚贤楼西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4643275,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n680_560",
+        "kind": "junction",
+        "name": "梅园餐厅东南侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4651711,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n760_560",
+        "kind": "junction",
+        "name": "尚善楼东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4660148,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n840_560",
+        "kind": "junction",
+        "name": "尚真楼西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4668585,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n920_560",
+        "kind": "junction",
+        "name": "尚真楼东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4677021,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1000_560",
+        "kind": "junction",
+        "name": "尚美楼东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4685458,
+          31.5950305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n120_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4592655,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n200_650",
+        "kind": "junction",
+        "name": "体育馆西北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4601092,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n280_650",
+        "kind": "junction",
+        "name": "体育馆东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4609528,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n360_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4617965,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n440_650",
+        "kind": "junction",
+        "name": "主体育场北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4626402,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n520_650",
+        "kind": "junction",
+        "name": "北门西侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4634838,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n600_650",
+        "kind": "junction",
+        "name": "北门东侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4643275,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n680_650",
+        "kind": "junction",
+        "name": "梅园餐厅东北侧路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4651711,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n760_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4660148,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n840_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4668585,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n920_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4677021,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "n1000_650",
+        "kind": "junction",
+        "name": "路口"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4685458,
+          31.595839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_gym",
+        "kind": "entrance",
+        "name": "体育馆南门",
+        "placeId": "gym",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4603201,
+          31.5951743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_stadium",
+        "kind": "entrance",
+        "name": "主体育场南门",
+        "placeId": "stadium",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4626929,
+          31.5950395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_canteen_m",
+        "kind": "entrance",
+        "name": "梅园餐厅南门",
+        "placeId": "canteen_m",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.464802,
+          31.5951743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_shangxian",
+        "kind": "entrance",
+        "name": "尚贤楼南门",
+        "placeId": "shangxian",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4646439,
+          31.5945005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_shangshan",
+        "kind": "entrance",
+        "name": "尚善楼南门",
+        "placeId": "shangshan",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4658039,
+          31.5945005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_shangshan_n",
+        "kind": "entrance",
+        "name": "尚善楼北门",
+        "placeId": "shangshan",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4658039,
+          31.5949317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_shangzhen",
+        "kind": "entrance",
+        "name": "尚真楼南门",
+        "placeId": "shangzhen",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4671749,
+          31.5945005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_shangmei",
+        "kind": "entrance",
+        "name": "尚美楼南门",
+        "placeId": "shangmei",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4682294,
+          31.5945005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_siqi",
+        "kind": "entrance",
+        "name": "思齐楼南门",
+        "placeId": "siqi",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4646439,
+          31.5938268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_siquan",
+        "kind": "entrance",
+        "name": "思泉楼南门",
+        "placeId": "siquan",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4658039,
+          31.5938268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_siyuan",
+        "kind": "entrance",
+        "name": "思源楼南门",
+        "placeId": "siyuan",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4672276,
+          31.5931082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_sixian",
+        "kind": "entrance",
+        "name": "思贤楼南门",
+        "placeId": "sixian",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4682294,
+          31.5931082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_lib",
+        "kind": "entrance",
+        "name": "图书馆东门",
+        "placeId": "lib",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4634205,
+          31.5918415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_lib_s",
+        "kind": "entrance",
+        "name": "图书馆南门",
+        "placeId": "lib",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4627456,
+          31.5914912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_auditorium",
+        "kind": "entrance",
+        "name": "滨江大礼堂南门",
+        "placeId": "auditorium",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4659357,
+          31.5923176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_activity",
+        "kind": "entrance",
+        "name": "学生活动中心西门",
+        "placeId": "activity",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4647071,
+          31.5932025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_minxue",
+        "kind": "entrance",
+        "name": "敏学楼南门",
+        "placeId": "minxue",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4597928,
+          31.5930183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_minxue_n",
+        "kind": "entrance",
+        "name": "敏学楼北门",
+        "placeId": "minxue",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4597928,
+          31.5936292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_duxue",
+        "kind": "entrance",
+        "name": "笃学楼南门",
+        "placeId": "duxue",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4597928,
+          31.5923446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_research",
+        "kind": "entrance",
+        "name": "南京信息工程大学无锡研究院南门",
+        "placeId": "research",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4674912,
+          31.591581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_iccenter",
+        "kind": "entrance",
+        "name": "集成电路工艺联合创新中心北门",
+        "placeId": "iccenter",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.467333,
+          31.5929105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_teacher",
+        "kind": "entrance",
+        "name": "教师公寓东门",
+        "placeId": "teacher",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4677443,
+          31.5912576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_police",
+        "kind": "entrance",
+        "name": "警务室东门",
+        "placeId": "police",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.463526,
+          31.5910331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li1",
+        "kind": "entrance",
+        "name": "李园1号南门",
+        "placeId": "li1",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4593288,
+          31.5919943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li2",
+        "kind": "entrance",
+        "name": "李园2号南门",
+        "placeId": "li2",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4602146,
+          31.5919943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li3",
+        "kind": "entrance",
+        "name": "李园3号南门",
+        "placeId": "li3",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4611005,
+          31.5919943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li4",
+        "kind": "entrance",
+        "name": "李园4号南门",
+        "placeId": "li4",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4593288,
+          31.5916709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li5",
+        "kind": "entrance",
+        "name": "李园5号南门",
+        "placeId": "li5",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4602146,
+          31.5916709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li6",
+        "kind": "entrance",
+        "name": "李园6号南门",
+        "placeId": "li6",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4611005,
+          31.5916709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li7",
+        "kind": "entrance",
+        "name": "李园7号南门",
+        "placeId": "li7",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4593288,
+          31.5913475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li8",
+        "kind": "entrance",
+        "name": "李园8号南门",
+        "placeId": "li8",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4602146,
+          31.5913475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li9",
+        "kind": "entrance",
+        "name": "李园9号南门",
+        "placeId": "li9",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4611005,
+          31.5913475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li10",
+        "kind": "entrance",
+        "name": "李园10号南门",
+        "placeId": "li10",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4593288,
+          31.5910241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_li11",
+        "kind": "entrance",
+        "name": "李园11号南门",
+        "placeId": "li11",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4611005,
+          31.5910241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_tao1",
+        "kind": "entrance",
+        "name": "桃园1号南门",
+        "placeId": "tao1",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4646228,
+          31.5917248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_tao2",
+        "kind": "entrance",
+        "name": "桃园2号南门",
+        "placeId": "tao2",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4652766,
+          31.5917248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_tao3",
+        "kind": "entrance",
+        "name": "桃园3号南门",
+        "placeId": "tao3",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4659304,
+          31.5917248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_tao4",
+        "kind": "entrance",
+        "name": "桃园4号南门",
+        "placeId": "tao4",
+        "note": "示意入口，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4652766,
+          31.5914014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_gate_n",
+        "kind": "entrance",
+        "name": "北门",
+        "placeId": "gate_n",
+        "note": "示意校门，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4639057,
+          31.5957941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_gate_s",
+        "kind": "entrance",
+        "name": "南门",
+        "placeId": "gate_s",
+        "note": "示意校门，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4639057,
+          31.5904042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_gate_e",
+        "kind": "entrance",
+        "name": "东门",
+        "placeId": "gate_e",
+        "note": "示意校门，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4690942,
+          31.5928746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "node",
+        "nodeId": "e_gate_w",
+        "kind": "entrance",
+        "name": "西门",
+        "placeId": "gate_w",
+        "note": "示意校门，待现场核实"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4585062,
+          31.5928746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_0",
+        "from": "n40_40",
+        "to": "n40_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5903593
+          ],
+          [
+            120.4584218,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_1",
+        "from": "n40_120",
+        "to": "n40_200",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.591078
+          ],
+          [
+            120.4584218,
+            31.5917966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_2",
+        "from": "n40_200",
+        "to": "n40_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5917966
+          ],
+          [
+            120.4584218,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_3",
+        "from": "n40_250",
+        "to": "n40_280",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5922458
+          ],
+          [
+            120.4584218,
+            31.5925153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_4",
+        "from": "n40_280",
+        "to": "n40_360",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5925153
+          ],
+          [
+            120.4584218,
+            31.5932339
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_5",
+        "from": "n40_360",
+        "to": "n40_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5932339
+          ],
+          [
+            120.4584218,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_6",
+        "from": "n40_410",
+        "to": "n40_440",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5936831
+          ],
+          [
+            120.4584218,
+            31.5939526
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_7",
+        "from": "n40_440",
+        "to": "n40_520",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5939526
+          ],
+          [
+            120.4584218,
+            31.5946712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_8",
+        "from": "n40_520",
+        "to": "n40_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5946712
+          ],
+          [
+            120.4584218,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_9",
+        "from": "n40_560",
+        "to": "n40_600",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5950305
+          ],
+          [
+            120.4584218,
+            31.5953899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v40_10",
+        "from": "n40_600",
+        "to": "n40_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5953899
+          ],
+          [
+            120.4584218,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_0",
+        "from": "n330_40",
+        "to": "n330_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5903593
+          ],
+          [
+            120.4614801,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_1",
+        "from": "n330_120",
+        "to": "n330_200",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.591078
+          ],
+          [
+            120.4614801,
+            31.5917966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_2",
+        "from": "n330_200",
+        "to": "n330_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5917966
+          ],
+          [
+            120.4614801,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_3",
+        "from": "n330_250",
+        "to": "n330_280",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5922458
+          ],
+          [
+            120.4614801,
+            31.5925153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_4",
+        "from": "n330_280",
+        "to": "n330_360",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5925153
+          ],
+          [
+            120.4614801,
+            31.5932339
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_5",
+        "from": "n330_360",
+        "to": "n330_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5932339
+          ],
+          [
+            120.4614801,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_6",
+        "from": "n330_410",
+        "to": "n330_440",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5936831
+          ],
+          [
+            120.4614801,
+            31.5939526
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_7",
+        "from": "n330_440",
+        "to": "n330_520",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5939526
+          ],
+          [
+            120.4614801,
+            31.5946712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_8",
+        "from": "n330_520",
+        "to": "n330_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5946712
+          ],
+          [
+            120.4614801,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_9",
+        "from": "n330_560",
+        "to": "n330_600",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5950305
+          ],
+          [
+            120.4614801,
+            31.5953899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v330_10",
+        "from": "n330_600",
+        "to": "n330_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5953899
+          ],
+          [
+            120.4614801,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_0",
+        "from": "n570_40",
+        "to": "n570_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5903593
+          ],
+          [
+            120.4640111,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_1",
+        "from": "n570_120",
+        "to": "n570_200",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.591078
+          ],
+          [
+            120.4640111,
+            31.5917966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_2",
+        "from": "n570_200",
+        "to": "n570_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5917966
+          ],
+          [
+            120.4640111,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_3",
+        "from": "n570_250",
+        "to": "n570_280",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5922458
+          ],
+          [
+            120.4640111,
+            31.5925153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_4",
+        "from": "n570_280",
+        "to": "n570_360",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5925153
+          ],
+          [
+            120.4640111,
+            31.5932339
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_5",
+        "from": "n570_360",
+        "to": "n570_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5932339
+          ],
+          [
+            120.4640111,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_6",
+        "from": "n570_410",
+        "to": "n570_440",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5936831
+          ],
+          [
+            120.4640111,
+            31.5939526
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_7",
+        "from": "n570_440",
+        "to": "n570_520",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5939526
+          ],
+          [
+            120.4640111,
+            31.5946712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_8",
+        "from": "n570_520",
+        "to": "n570_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5946712
+          ],
+          [
+            120.4640111,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_9",
+        "from": "n570_560",
+        "to": "n570_600",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5950305
+          ],
+          [
+            120.4640111,
+            31.5953899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v570_10",
+        "from": "n570_600",
+        "to": "n570_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5953899
+          ],
+          [
+            120.4640111,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_0",
+        "from": "n810_40",
+        "to": "n810_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5903593
+          ],
+          [
+            120.4665421,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_1",
+        "from": "n810_120",
+        "to": "n810_200",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.591078
+          ],
+          [
+            120.4665421,
+            31.5917966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_2",
+        "from": "n810_200",
+        "to": "n810_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5917966
+          ],
+          [
+            120.4665421,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_3",
+        "from": "n810_250",
+        "to": "n810_280",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5922458
+          ],
+          [
+            120.4665421,
+            31.5925153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_4",
+        "from": "n810_280",
+        "to": "n810_360",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5925153
+          ],
+          [
+            120.4665421,
+            31.5932339
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_5",
+        "from": "n810_360",
+        "to": "n810_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5932339
+          ],
+          [
+            120.4665421,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_6",
+        "from": "n810_410",
+        "to": "n810_440",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5936831
+          ],
+          [
+            120.4665421,
+            31.5939526
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_7",
+        "from": "n810_440",
+        "to": "n810_520",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5939526
+          ],
+          [
+            120.4665421,
+            31.5946712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_8",
+        "from": "n810_520",
+        "to": "n810_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5946712
+          ],
+          [
+            120.4665421,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_9",
+        "from": "n810_560",
+        "to": "n810_600",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5950305
+          ],
+          [
+            120.4665421,
+            31.5953899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v810_10",
+        "from": "n810_600",
+        "to": "n810_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5953899
+          ],
+          [
+            120.4665421,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_0",
+        "from": "n1060_40",
+        "to": "n1060_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5903593
+          ],
+          [
+            120.4691786,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_1",
+        "from": "n1060_120",
+        "to": "n1060_200",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.591078
+          ],
+          [
+            120.4691786,
+            31.5917966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_2",
+        "from": "n1060_200",
+        "to": "n1060_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5917966
+          ],
+          [
+            120.4691786,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_3",
+        "from": "n1060_250",
+        "to": "n1060_280",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5922458
+          ],
+          [
+            120.4691786,
+            31.5925153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_4",
+        "from": "n1060_280",
+        "to": "n1060_360",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5925153
+          ],
+          [
+            120.4691786,
+            31.5932339
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_5",
+        "from": "n1060_360",
+        "to": "n1060_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5932339
+          ],
+          [
+            120.4691786,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_6",
+        "from": "n1060_410",
+        "to": "n1060_440",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5936831
+          ],
+          [
+            120.4691786,
+            31.5939526
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_7",
+        "from": "n1060_440",
+        "to": "n1060_520",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5939526
+          ],
+          [
+            120.4691786,
+            31.5946712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_8",
+        "from": "n1060_520",
+        "to": "n1060_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5946712
+          ],
+          [
+            120.4691786,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_9",
+        "from": "n1060_560",
+        "to": "n1060_600",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5950305
+          ],
+          [
+            120.4691786,
+            31.5953899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_v1060_10",
+        "from": "n1060_600",
+        "to": "n1060_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4691786,
+            31.5953899
+          ],
+          [
+            120.4691786,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_0",
+        "from": "n40_40",
+        "to": "n120_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5903593
+          ],
+          [
+            120.4592655,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_1",
+        "from": "n120_40",
+        "to": "n200_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4592655,
+            31.5903593
+          ],
+          [
+            120.4601092,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_2",
+        "from": "n200_40",
+        "to": "n280_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4601092,
+            31.5903593
+          ],
+          [
+            120.4609528,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_3",
+        "from": "n280_40",
+        "to": "n330_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4609528,
+            31.5903593
+          ],
+          [
+            120.4614801,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_4",
+        "from": "n330_40",
+        "to": "n360_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5903593
+          ],
+          [
+            120.4617965,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_5",
+        "from": "n360_40",
+        "to": "n440_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4617965,
+            31.5903593
+          ],
+          [
+            120.4626402,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_6",
+        "from": "n440_40",
+        "to": "n520_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4626402,
+            31.5903593
+          ],
+          [
+            120.4634838,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_7",
+        "from": "n520_40",
+        "to": "n570_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4634838,
+            31.5903593
+          ],
+          [
+            120.4640111,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_8",
+        "from": "n570_40",
+        "to": "n600_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5903593
+          ],
+          [
+            120.4643275,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_9",
+        "from": "n600_40",
+        "to": "n680_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4643275,
+            31.5903593
+          ],
+          [
+            120.4651711,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_10",
+        "from": "n680_40",
+        "to": "n760_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4651711,
+            31.5903593
+          ],
+          [
+            120.4660148,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_11",
+        "from": "n760_40",
+        "to": "n810_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4660148,
+            31.5903593
+          ],
+          [
+            120.4665421,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_12",
+        "from": "n810_40",
+        "to": "n840_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5903593
+          ],
+          [
+            120.4668585,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_13",
+        "from": "n840_40",
+        "to": "n920_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4668585,
+            31.5903593
+          ],
+          [
+            120.4677021,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_14",
+        "from": "n920_40",
+        "to": "n1000_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4677021,
+            31.5903593
+          ],
+          [
+            120.4685458,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h40_15",
+        "from": "n1000_40",
+        "to": "n1060_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4685458,
+            31.5903593
+          ],
+          [
+            120.4691786,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_0",
+        "from": "n40_250",
+        "to": "n120_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5922458
+          ],
+          [
+            120.4592655,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_1",
+        "from": "n120_250",
+        "to": "n200_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4592655,
+            31.5922458
+          ],
+          [
+            120.4601092,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_2",
+        "from": "n200_250",
+        "to": "n280_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4601092,
+            31.5922458
+          ],
+          [
+            120.4609528,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_3",
+        "from": "n280_250",
+        "to": "n330_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4609528,
+            31.5922458
+          ],
+          [
+            120.4614801,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_4",
+        "from": "n330_250",
+        "to": "n360_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5922458
+          ],
+          [
+            120.4617965,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_5",
+        "from": "n360_250",
+        "to": "n440_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4617965,
+            31.5922458
+          ],
+          [
+            120.4626402,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_6",
+        "from": "n440_250",
+        "to": "n520_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4626402,
+            31.5922458
+          ],
+          [
+            120.4634838,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_7",
+        "from": "n520_250",
+        "to": "n570_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4634838,
+            31.5922458
+          ],
+          [
+            120.4640111,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_8",
+        "from": "n570_250",
+        "to": "n600_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5922458
+          ],
+          [
+            120.4643275,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_9",
+        "from": "n600_250",
+        "to": "n680_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4643275,
+            31.5922458
+          ],
+          [
+            120.4651711,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_10",
+        "from": "n680_250",
+        "to": "n760_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4651711,
+            31.5922458
+          ],
+          [
+            120.4660148,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_11",
+        "from": "n760_250",
+        "to": "n810_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4660148,
+            31.5922458
+          ],
+          [
+            120.4665421,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_12",
+        "from": "n810_250",
+        "to": "n840_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5922458
+          ],
+          [
+            120.4668585,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_13",
+        "from": "n840_250",
+        "to": "n920_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4668585,
+            31.5922458
+          ],
+          [
+            120.4677021,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_14",
+        "from": "n920_250",
+        "to": "n1000_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4677021,
+            31.5922458
+          ],
+          [
+            120.4685458,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h250_15",
+        "from": "n1000_250",
+        "to": "n1060_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4685458,
+            31.5922458
+          ],
+          [
+            120.4691786,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_0",
+        "from": "n40_410",
+        "to": "n120_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5936831
+          ],
+          [
+            120.4592655,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_1",
+        "from": "n120_410",
+        "to": "n200_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4592655,
+            31.5936831
+          ],
+          [
+            120.4601092,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_2",
+        "from": "n200_410",
+        "to": "n280_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4601092,
+            31.5936831
+          ],
+          [
+            120.4609528,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_3",
+        "from": "n280_410",
+        "to": "n330_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4609528,
+            31.5936831
+          ],
+          [
+            120.4614801,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_4",
+        "from": "n330_410",
+        "to": "n360_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5936831
+          ],
+          [
+            120.4617965,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_5",
+        "from": "n360_410",
+        "to": "n440_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4617965,
+            31.5936831
+          ],
+          [
+            120.4626402,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_6",
+        "from": "n440_410",
+        "to": "n520_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4626402,
+            31.5936831
+          ],
+          [
+            120.4634838,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_7",
+        "from": "n520_410",
+        "to": "n570_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4634838,
+            31.5936831
+          ],
+          [
+            120.4640111,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_8",
+        "from": "n570_410",
+        "to": "n600_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5936831
+          ],
+          [
+            120.4643275,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_9",
+        "from": "n600_410",
+        "to": "n680_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4643275,
+            31.5936831
+          ],
+          [
+            120.4651711,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_10",
+        "from": "n680_410",
+        "to": "n760_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4651711,
+            31.5936831
+          ],
+          [
+            120.4660148,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_11",
+        "from": "n760_410",
+        "to": "n810_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4660148,
+            31.5936831
+          ],
+          [
+            120.4665421,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_12",
+        "from": "n810_410",
+        "to": "n840_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5936831
+          ],
+          [
+            120.4668585,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_13",
+        "from": "n840_410",
+        "to": "n920_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4668585,
+            31.5936831
+          ],
+          [
+            120.4677021,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_14",
+        "from": "n920_410",
+        "to": "n1000_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4677021,
+            31.5936831
+          ],
+          [
+            120.4685458,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h410_15",
+        "from": "n1000_410",
+        "to": "n1060_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4685458,
+            31.5936831
+          ],
+          [
+            120.4691786,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_0",
+        "from": "n40_560",
+        "to": "n120_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.5950305
+          ],
+          [
+            120.4592655,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_1",
+        "from": "n120_560",
+        "to": "n200_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4592655,
+            31.5950305
+          ],
+          [
+            120.4601092,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_2",
+        "from": "n200_560",
+        "to": "n280_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4601092,
+            31.5950305
+          ],
+          [
+            120.4609528,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_3",
+        "from": "n280_560",
+        "to": "n330_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4609528,
+            31.5950305
+          ],
+          [
+            120.4614801,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_4",
+        "from": "n330_560",
+        "to": "n360_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.5950305
+          ],
+          [
+            120.4617965,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_5",
+        "from": "n360_560",
+        "to": "n440_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4617965,
+            31.5950305
+          ],
+          [
+            120.4626402,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_6",
+        "from": "n440_560",
+        "to": "n520_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4626402,
+            31.5950305
+          ],
+          [
+            120.4634838,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_7",
+        "from": "n520_560",
+        "to": "n570_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4634838,
+            31.5950305
+          ],
+          [
+            120.4640111,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_8",
+        "from": "n570_560",
+        "to": "n600_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.5950305
+          ],
+          [
+            120.4643275,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_9",
+        "from": "n600_560",
+        "to": "n680_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4643275,
+            31.5950305
+          ],
+          [
+            120.4651711,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_10",
+        "from": "n680_560",
+        "to": "n760_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4651711,
+            31.5950305
+          ],
+          [
+            120.4660148,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_11",
+        "from": "n760_560",
+        "to": "n810_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4660148,
+            31.5950305
+          ],
+          [
+            120.4665421,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_12",
+        "from": "n810_560",
+        "to": "n840_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.5950305
+          ],
+          [
+            120.4668585,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_13",
+        "from": "n840_560",
+        "to": "n920_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4668585,
+            31.5950305
+          ],
+          [
+            120.4677021,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_14",
+        "from": "n920_560",
+        "to": "n1000_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4677021,
+            31.5950305
+          ],
+          [
+            120.4685458,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h560_15",
+        "from": "n1000_560",
+        "to": "n1060_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4685458,
+            31.5950305
+          ],
+          [
+            120.4691786,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_0",
+        "from": "n40_650",
+        "to": "n120_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4584218,
+            31.595839
+          ],
+          [
+            120.4592655,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_1",
+        "from": "n120_650",
+        "to": "n200_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4592655,
+            31.595839
+          ],
+          [
+            120.4601092,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_2",
+        "from": "n200_650",
+        "to": "n280_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4601092,
+            31.595839
+          ],
+          [
+            120.4609528,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_3",
+        "from": "n280_650",
+        "to": "n330_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4609528,
+            31.595839
+          ],
+          [
+            120.4614801,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_4",
+        "from": "n330_650",
+        "to": "n360_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4614801,
+            31.595839
+          ],
+          [
+            120.4617965,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_5",
+        "from": "n360_650",
+        "to": "n440_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4617965,
+            31.595839
+          ],
+          [
+            120.4626402,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_6",
+        "from": "n440_650",
+        "to": "n520_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4626402,
+            31.595839
+          ],
+          [
+            120.4634838,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_7",
+        "from": "n520_650",
+        "to": "n570_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4634838,
+            31.595839
+          ],
+          [
+            120.4640111,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_8",
+        "from": "n570_650",
+        "to": "n600_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4640111,
+            31.595839
+          ],
+          [
+            120.4643275,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_9",
+        "from": "n600_650",
+        "to": "n680_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4643275,
+            31.595839
+          ],
+          [
+            120.4651711,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_10",
+        "from": "n680_650",
+        "to": "n760_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4651711,
+            31.595839
+          ],
+          [
+            120.4660148,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_11",
+        "from": "n760_650",
+        "to": "n810_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4660148,
+            31.595839
+          ],
+          [
+            120.4665421,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_12",
+        "from": "n810_650",
+        "to": "n840_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4665421,
+            31.595839
+          ],
+          [
+            120.4668585,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_13",
+        "from": "n840_650",
+        "to": "n920_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4668585,
+            31.595839
+          ],
+          [
+            120.4677021,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_14",
+        "from": "n920_650",
+        "to": "n1000_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4677021,
+            31.595839
+          ],
+          [
+            120.4685458,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "rd_h650_15",
+        "from": "n1000_650",
+        "to": "n1060_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4685458,
+            31.595839
+          ],
+          [
+            120.4691786,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_gym",
+        "from": "e_gym",
+        "to": "n200_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4603201,
+            31.5951743
+          ],
+          [
+            120.4601092,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_stadium",
+        "from": "e_stadium",
+        "to": "n440_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4626929,
+            31.5950395
+          ],
+          [
+            120.4626402,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_canteen_m",
+        "from": "e_canteen_m",
+        "to": "n680_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.464802,
+            31.5951743
+          ],
+          [
+            120.4651711,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_shangxian",
+        "from": "e_shangxian",
+        "to": "n570_520",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4646439,
+            31.5945005
+          ],
+          [
+            120.4640111,
+            31.5946712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_shangshan",
+        "from": "e_shangshan",
+        "to": "n760_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4658039,
+            31.5945005
+          ],
+          [
+            120.4660148,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_shangshan_n",
+        "from": "e_shangshan_n",
+        "to": "n760_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4658039,
+            31.5949317
+          ],
+          [
+            120.4660148,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_shangzhen",
+        "from": "e_shangzhen",
+        "to": "n810_520",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4671749,
+            31.5945005
+          ],
+          [
+            120.4665421,
+            31.5946712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_shangmei",
+        "from": "e_shangmei",
+        "to": "n1000_560",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4682294,
+            31.5945005
+          ],
+          [
+            120.4685458,
+            31.5950305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_siqi",
+        "from": "e_siqi",
+        "to": "n600_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4646439,
+            31.5938268
+          ],
+          [
+            120.4643275,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_siquan",
+        "from": "e_siquan",
+        "to": "n760_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4658039,
+            31.5938268
+          ],
+          [
+            120.4660148,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_siyuan",
+        "from": "e_siyuan",
+        "to": "n810_360",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4672276,
+            31.5931082
+          ],
+          [
+            120.4665421,
+            31.5932339
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_sixian",
+        "from": "e_sixian",
+        "to": "n1000_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4682294,
+            31.5931082
+          ],
+          [
+            120.4685458,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_lib",
+        "from": "e_lib",
+        "to": "n520_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4634205,
+            31.5918415
+          ],
+          [
+            120.4634838,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_lib_s",
+        "from": "e_lib_s",
+        "to": "n440_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4627456,
+            31.5914912
+          ],
+          [
+            120.4626402,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_auditorium",
+        "from": "e_auditorium",
+        "to": "n760_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4659357,
+            31.5923176
+          ],
+          [
+            120.4660148,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_activity",
+        "from": "e_activity",
+        "to": "n600_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4647071,
+            31.5932025
+          ],
+          [
+            120.4643275,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_minxue",
+        "from": "e_minxue",
+        "to": "n200_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4597928,
+            31.5930183
+          ],
+          [
+            120.4601092,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_minxue_n",
+        "from": "e_minxue_n",
+        "to": "n200_410",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4597928,
+            31.5936292
+          ],
+          [
+            120.4601092,
+            31.5936831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_duxue",
+        "from": "e_duxue",
+        "to": "n200_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4597928,
+            31.5923446
+          ],
+          [
+            120.4601092,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_research",
+        "from": "e_research",
+        "to": "n920_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4674912,
+            31.591581
+          ],
+          [
+            120.4677021,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_iccenter",
+        "from": "e_iccenter",
+        "to": "n920_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.467333,
+            31.5929105
+          ],
+          [
+            120.4677021,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_teacher",
+        "from": "e_teacher",
+        "to": "n920_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4677443,
+            31.5912576
+          ],
+          [
+            120.4677021,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_police",
+        "from": "e_police",
+        "to": "n570_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.463526,
+            31.5910331
+          ],
+          [
+            120.4640111,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li1",
+        "from": "e_li1",
+        "to": "n120_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4593288,
+            31.5919943
+          ],
+          [
+            120.4592655,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li2",
+        "from": "e_li2",
+        "to": "n200_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4602146,
+            31.5919943
+          ],
+          [
+            120.4601092,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li3",
+        "from": "e_li3",
+        "to": "n280_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4611005,
+            31.5919943
+          ],
+          [
+            120.4609528,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li4",
+        "from": "e_li4",
+        "to": "n120_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4593288,
+            31.5916709
+          ],
+          [
+            120.4592655,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li5",
+        "from": "e_li5",
+        "to": "n200_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4602146,
+            31.5916709
+          ],
+          [
+            120.4601092,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li6",
+        "from": "e_li6",
+        "to": "n330_200",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4611005,
+            31.5916709
+          ],
+          [
+            120.4614801,
+            31.5917966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li7",
+        "from": "e_li7",
+        "to": "n40_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4593288,
+            31.5913475
+          ],
+          [
+            120.4584218,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li8",
+        "from": "e_li8",
+        "to": "n200_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4602146,
+            31.5913475
+          ],
+          [
+            120.4601092,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li9",
+        "from": "e_li9",
+        "to": "n330_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4611005,
+            31.5913475
+          ],
+          [
+            120.4614801,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li10",
+        "from": "e_li10",
+        "to": "n120_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4593288,
+            31.5910241
+          ],
+          [
+            120.4592655,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_li11",
+        "from": "e_li11",
+        "to": "n330_120",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4611005,
+            31.5910241
+          ],
+          [
+            120.4614801,
+            31.591078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_tao1",
+        "from": "e_tao1",
+        "to": "n570_200",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4646228,
+            31.5917248
+          ],
+          [
+            120.4640111,
+            31.5917966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_tao2",
+        "from": "e_tao2",
+        "to": "n680_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4652766,
+            31.5917248
+          ],
+          [
+            120.4651711,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_tao3",
+        "from": "e_tao3",
+        "to": "n760_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4659304,
+            31.5917248
+          ],
+          [
+            120.4660148,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_link_tao4",
+        "from": "e_tao4",
+        "to": "n680_250",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4652766,
+            31.5914014
+          ],
+          [
+            120.4651711,
+            31.5922458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_gate_gate_n",
+        "from": "e_gate_n",
+        "to": "n570_650",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4639057,
+            31.5957941
+          ],
+          [
+            120.4640111,
+            31.595839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_gate_gate_s",
+        "from": "e_gate_s",
+        "to": "n570_40",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4639057,
+            31.5904042
+          ],
+          [
+            120.4640111,
+            31.5903593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_gate_gate_e",
+        "from": "e_gate_e",
+        "to": "n1060_280",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4690942,
+            31.5928746
+          ],
+          [
+            120.4691786,
+            31.5925153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "edge",
+        "edgeId": "ed_gate_gate_w",
+        "from": "e_gate_w",
+        "to": "n40_280",
+        "direction": "both",
+        "access": "open",
+        "verifiedOn": "2026-11-22",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.4585062,
+            31.5928746
+          ],
+          [
+            120.4584218,
+            31.5925153
+          ]
+        ]
+      }
+    }
+  ]
+}
