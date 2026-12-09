@@ -1,38 +1,13 @@
-name: build-and-release
+name: Build Android ARM64
 
 on:
-  push:
-    tags: ['v*', '!v*-android-baseline']
   workflow_dispatch:
 
 concurrency:
-  group: build-and-release-${{ github.ref }}
+  group: android-arm64-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  windows:
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
-        with:
-          flutter-version: 3.24.3
-          channel: stable
-      - uses: dtolnay/rust-toolchain@stable
-      - run: flutter pub get
-      - run: flutter analyze --no-pub lib
-      - run: flutter test --no-pub
-      - run: cargo test --locked --workspace --manifest-path rust/Cargo.toml
-      - name: Build Windows release + installer
-        run: |
-          choco install nsis -y --no-progress
-          ./scripts/build_release_windows.ps1
-      - uses: actions/upload-artifact@v4
-        with:
-          name: windows-installer
-          path: dist/*_setup.exe
-          if-no-files-found: error
-
   android:
     runs-on: ubuntu-latest
     steps:
@@ -84,21 +59,3 @@ jobs:
             build/app/outputs/flutter-apk/app-release.apk
             build/app/outputs/flutter-apk/android-arm64.json
           if-no-files-found: error
-
-  release:
-    needs: [windows, android]
-    if: startsWith(github.ref, 'refs/tags/v')
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          path: artifacts
-      - uses: softprops/action-gh-release@v2
-        with:
-          fail_on_unmatched_files: true
-          files: |
-            artifacts/windows-installer/*_setup.exe
-            artifacts/android-apk/app-release.apk
-            artifacts/android-apk/android-arm64.json
